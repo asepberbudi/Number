@@ -1,0 +1,6 @@
+{
+  "name": "Number Meadow",
+  "description": "A joyful counting game for KG-A students to practice numbers 1 to 10 with star rewards, X feedback, and a fireworks finale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+@keyframes gentle-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px) rotate(-2deg); }
+  40% { transform: translateX(6px) rotate(2deg); }
+  60% { transform: translateX(-4px) rotate(-1deg); }
+  80% { transform: translateX(4px) rotate(1deg); }
+}
+
+@keyframes star-pop {
+  0% { transform: scale(0.5); opacity: 0; }
+  60% { transform: scale(1.16); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes count-bounce {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.14) translateY(-4px); }
+  100% { transform: scale(1); }
+}
+
+.animate-gentle-shake {
+  animation: gentle-shake 0.36s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.animate-star-pop {
+  animation: star-pop 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-count-bounce {
+  animation: count-bounce 0.25s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-shake,
+  .animate-star-pop,
+  .animate-count-bounce {
+    animation: none !important;
+  }
+}
